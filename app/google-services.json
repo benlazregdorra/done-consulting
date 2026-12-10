@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547295415057",
+    "project_id": "doneconsulting-7a78b",
+    "storage_bucket": "doneconsulting-7a78b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547295415057:android:0cd7d571e8a9f494225ab0",
+        "android_client_info": {
+          "package_name": "com.doneconsulting.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvKkcN6YEEx1X01VkMz8YebwAK5Rh9aqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

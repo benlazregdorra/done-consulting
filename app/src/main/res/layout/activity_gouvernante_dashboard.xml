@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DoneConsulting"
+            android:textColor="#1E3A8A"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tableau de bord Gouvernante"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnShift"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Démarrer ma vacation"
+            android:enabled="false"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnAttendance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestion des présences"
+            android:enabled="false"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnReplacement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remplacements"
+            android:enabled="false"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnRequests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Requêtes correctives"
+            android:enabled="false"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnCorrections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Corrections en cours"
+            android:enabled="false"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Déconnexion"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#DC2626"/>
+
+    </LinearLayout>
+</ScrollView>

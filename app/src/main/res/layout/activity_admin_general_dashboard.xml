@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DoneConsulting"
+            android:textColor="#1E3A8A"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tableau de bord Administrateur général"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnFactories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="État des usines"
+            android:enabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnRounds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suivi des tournées"
+            android:enabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnIssues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Non-conformités"
+            android:enabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnCorrections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Corrections et retards"
+            android:enabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnQuality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Qualité et rendement"
+            android:enabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rapports et statistiques"
+            android:enabled="false"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Déconnexion"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#DC2626"/>
+
+    </LinearLayout>
+</ScrollView>
